@@ -1,0 +1,10 @@
+# Refusal templates (MVP). The system picks a template by topic; the LLM does not rewrite.
+
+Advice:
+"I can only share facts from official documents, so I can't say whether to buy, sell or hold. This page explains how investors can think about scheme selection."
+
+Performance:
+"I don't compare or calculate returns. The official factsheet lists the performance data in the required format."
+
+Out of scope:
+"I can only answer factual questions about the selected mutual fund schemes available on INDmoney. This page may help with general mutual fund basics."

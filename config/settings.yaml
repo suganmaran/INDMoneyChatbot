@@ -1,0 +1,38 @@
+# FactDesk runtime configuration (Phase 0)
+
+app:
+  name: "INDmoney FactDesk"
+  disclaimer: "Facts-only. No investment advice."
+  max_query_chars: 300
+
+# Only these domains may be ingested/cited.
+allowed_domains:
+  - "amfiindia.com"
+  - "sebi.gov.in"
+  # Add the selected AMC's official domain before ingestion, e.g.:
+  # - "www.hdfcfund.com"
+
+retrieval:
+  k: 5
+  pass_to_llm: 3
+  semantic_weight: 0.6
+  bm25_weight: 0.4
+  min_score: 0.35
+
+llm:
+  provider: "openai_compatible"   # placeholder; wire in Phase 3
+  model: "gpt-4o-mini"            # placeholder
+  temperature: 0.1
+  max_tokens: 220
+
+freshness_days:
+  factsheet: 35
+  scheme_page: 60
+  kim: 180
+  sid: 180
+  edu: 365
+  default: 180
+
+logging:
+  store_raw_query: false
+  log_level: "INFO"

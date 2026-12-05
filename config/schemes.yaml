@@ -1,0 +1,38 @@
+# Selected schemes (confirm before Phase 1 ingestion).
+# Each scheme should include canonical name, aliases, and category.
+
+amc:
+  name: "TBD_AMC"
+  official_domain: "TBD"
+
+schemes:
+  - id: "scheme_1"
+    name: "TBD Large Cap Fund"
+    category: "large_cap"
+    aliases:
+      - "large cap"
+      - "large-cap"
+    enabled: true
+
+  - id: "scheme_2"
+    name: "TBD Flexi Cap / Index Fund"
+    category: "flexi_or_index"
+    aliases:
+      - "flexi cap"
+      - "index fund"
+    enabled: true
+
+  - id: "scheme_3"
+    name: "TBD ELSS Tax Saver Fund"
+    category: "elss"
+    aliases:
+      - "elss"
+      - "tax saver"
+    enabled: true
+
+  # Optional 4th scheme (hybrid/debt) for riskometer variety
+  # - id: "scheme_4"
+  #   name: "TBD Hybrid/Debt Fund"
+  #   category: "hybrid_or_debt"
+  #   aliases: []
+  #   enabled: false

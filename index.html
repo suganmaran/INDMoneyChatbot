@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>INDmoney FactDesk</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="logo">FD</div>
+        <div>
+          <h1>INDmoney FactDesk</h1>
+          <p>Facts-only mutual fund FAQ assistant</p>
+        </div>
+      </div>
+      <div class="panel">
+        <h2>Scope</h2>
+        <p>Answers factual questions using official AMC/SEBI/AMFI sources (starter corpus).</p>
+      </div>
+      <div class="panel">
+        <h2>Try asking</h2>
+        <button class="example" data-q="What is the lock-in period for the ELSS scheme?">What is the lock-in period for the ELSS scheme?</button>
+        <button class="example" data-q="What is the minimum SIP amount for the large-cap scheme?">What is the minimum SIP amount for the large-cap scheme?</button>
+        <button class="example" data-q="How do I download my capital-gains statement?">How do I download my capital-gains statement?</button>
+      </div>
+      <div class="panel note">
+        <strong>Facts-only. No investment advice.</strong>
+        <p>No PII. No return predictions or comparisons.</p>
+      </div>
+    </aside>
+
+    <main class="chat">
+      <header class="chat-header">
+        <div>
+          <h2>Chat</h2>
+          <p>Ask a factual question about supported mutual fund schemes.</p>
+        </div>
+        <div class="status" id="status">Ready</div>
+      </header>
+
+      <section id="messages" class="messages" aria-live="polite">
+        <div class="msg bot">
+          <div class="bubble">
+            Hi! I answer factual questions about selected mutual fund schemes on INDmoney, straight from official documents.
+            <div class="meta">Facts-only. No investment advice.</div>
+          </div>
+        </div>
+      </section>
+
+      <footer class="composer">
+        <form id="chat-form">
+          <input id="question" type="text" maxlength="300" placeholder="Ask a factual question..." autocomplete="off" />
+          <button id="send" type="submit">Send</button>
+        </form>
+        <p class="disclaimer">Answers are based on official AMC/SEBI/AMFI sources and may not reflect latest updates. Mutual fund investments are subject to market risks; read scheme documents carefully.</p>
+      </footer>
+    </main>
+  </div>
+  <script src="/js/app.js"></script>
+</body>
+</html>

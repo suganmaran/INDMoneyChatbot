@@ -1,0 +1,10 @@
+# Topic -> verified educational link map.
+# All URLs must be public, allow-listed (AMC/SEBI/AMFI), and verified before use.
+
+advice_general: "https://www.amfiindia.com/investor-corner/knowledge-center"
+risk_suitability: "https://www.amfiindia.com/investor-corner/knowledge-center"
+performance: "https://www.amfiindia.com/investor-corner/knowledge-center"  # replace with scheme factsheet URL at runtime when available
+tax_planning: "https://www.amfiindia.com/investor-corner/knowledge-center"
+out_of_scope: "https://www.amfiindia.com/investor-corner/knowledge-center"
+
+# NOTE: Replace placeholders with specific verified URLs during Phase 1/3.
