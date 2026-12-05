@@ -1,4 +1,4 @@
-# INDmoney FactDesk
+﻿# INDmoney FactDesk
 
 Citation-first, facts-only mutual fund FAQ assistant (MVP prototype).
 
@@ -76,10 +76,10 @@ copy .env.example .env
 
 Add your LLM key to `.env` when implementing Phase 3.
 
-## Run (UI)
+## Run (Streamlit UI - local)
 
 ```bash
-streamlit run app.py
+streamlit run streamlit_app.py
 ```
 
 ## Run (API + Web Chat UI)
@@ -90,6 +90,23 @@ uvicorn server.main:app --reload
 # POST http://127.0.0.1:8000/ask  {"question":"What is exit load?"}
 # GET  http://127.0.0.1:8000/health
 ```
+
+## Deploy (Vercel)
+
+This repo includes a Vercel FastAPI entrypoint (`app.py`) and `vercel.json`.
+
+- **Framework preset:** Other
+- **Build command:** *(none)*
+- **Output directory:** *(none)*
+- **Install command:** default (`pip install -r requirements.txt`)
+- **Startup command:** *(none; serverless)*
+- **Env vars:** none required for the current extractive baseline (optional later: `GROQ_API_KEY`)
+
+Notes:
+- Top-level `app.py` exports `server.main:app` (required by Vercel FastAPI detection).
+- `requirements.txt` is slim for serverless. Use `pip install -r requirements-dev.txt` for local/dev.
+- Streamlit local demo: `streamlit_app.py`. CLI prototype: `cli.py`.
+- On Vercel, query-time embedding model loading is unavailable; retrieval falls back to BM25/lexical over bundled `data/processed/chunks.jsonl`.
 
 ## Next phases
 
@@ -103,3 +120,4 @@ uvicorn server.main:app --reload
 ## Disclaimer
 
 Facts-only. No investment advice. Answers are drawn from official AMC, SEBI and AMFI documents and may not reflect the latest updates. Mutual fund investments are subject to market risks; please read all scheme-related documents carefully.
+

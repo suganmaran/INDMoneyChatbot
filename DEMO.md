@@ -1,10 +1,10 @@
-# Demo Script (Phase 10)
+﻿# Demo Script (Phase 10)
 
 ## Setup
 
 ```powershell
 cd "C:\Users\DELL\OneDrive\Documents\Default Project\INDMoneyChatbot"
-pip install -r requirements.txt
+pip install -r requirements-dev.txt
 # optional: copy .env.example .env  (LLM key not required for current extractive baseline)
 python -m src.ingest --no-embeddings   # rebuild starter corpus/index metadata if needed
 uvicorn server.main:app --reload
